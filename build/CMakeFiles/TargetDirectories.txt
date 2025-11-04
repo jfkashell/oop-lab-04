@@ -1,0 +1,4 @@
+C:/projects/OOP-lab-4/build/CMakeFiles/OOP_Lab4.dir
+C:/projects/OOP-lab-4/build/CMakeFiles/OOP_Lab4_tests.dir
+C:/projects/OOP-lab-4/build/CMakeFiles/edit_cache.dir
+C:/projects/OOP-lab-4/build/CMakeFiles/rebuild_cache.dir
